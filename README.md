@@ -38,6 +38,10 @@ Learning Artificial Intelligent Robotics Field
 
 6. Testing: Selenium, Robot Framework, Postman
 
+7. Qunatum: Gurobi, Dwave, IonQ, QuERA, Quanfluence
+
+8. Robotics: ROS2
+
 ## Resume
 [https://resume.eqanahmad.com](https://resume.eqanahmad.com)
 
